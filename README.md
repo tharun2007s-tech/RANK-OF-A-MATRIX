@@ -5,11 +5,19 @@ To write a python program to find the rank of a matrix
 1. 	Hardware – PCs
 2. 	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-### Step 1: 
-### Step 2: 
-### Step 3: Using the np.linalg.matrix_rank(), we can find the rank of the given matrix.
-### Step 4: 
-## Program:
+
+Step 1: 
+Import the NumPy library.
+
+Step 2: 
+Create a matrix using `np.array()` with the given elements.
+
+Step 3: 
+Use the `np.linalg.matrix_rank()` function to calculate the rank of the given matrix.
+
+Step 4:
+Display the calculated rank using the `print()` statement.
+
 
 ~~~python
 #Program to find the rank of a matrix.
